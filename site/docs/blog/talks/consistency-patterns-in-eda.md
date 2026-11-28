@@ -7,14 +7,6 @@ keywords: event-driven architecture, consistency, coordination, outbox pattern, 
 
 [`#community`](/#community)
 
-<div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0;">
-  <a href="../../../img/bg1.jpg" target="_blank"><img src="../../../img/bg1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/bg2.jpg" target="_blank"><img src="../../../img/bg2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/be1.jpg" target="_blank"><img src="../../../img/be1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/mo2.jpg" target="_blank"><img src="../../../img/mo2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/mo1.jpg" target="_blank"><img src="../../../img/mo1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-</div>
-
 ## Abstract
 
 Distributed systems have a dirty secret.
@@ -67,3 +59,11 @@ so you walk away actually knowing which one to reach for and why.
 - 🇲🇦 [Devoxx Morocco Casablanca](https://devoxx.ma)
 
 *[See all talks](../)*
+
+<div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0;">
+  <a href="../../../img/bg1.jpg" target="_blank"><img src="../../../img/bg1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/bg2.jpg" target="_blank"><img src="../../../img/bg2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/be1.jpg" target="_blank"><img src="../../../img/be1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/mo2.jpg" target="_blank"><img src="../../../img/mo2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/mo1.jpg" target="_blank"><img src="../../../img/mo1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+</div>
