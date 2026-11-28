@@ -7,20 +7,13 @@ keywords: event-driven architecture, consistency, coordination, outbox pattern, 
 
 [`#community`](/#community)
 
-## Elevator Pitch
-
-As AI writes more and more of our code,
-what actually matters for engineers is shifting —
-it's less about typing out the implementation
-and more about knowing how to design systems that hold up.
-
-Data consistency in distributed systems is a perfect example:
-no prompt is going to save you when your database rolls back,
-but your message broker already published that domain event.
-
-This talk breaks down the patterns —
-Outbox, Inbox, Sagas, idempotent consumers —
-so you walk away actually knowing which one to reach for and why.
+<div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0;">
+  <a href="../../../img/bg1.jpg" target="_blank"><img src="../../../img/bg1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/bg2.jpg" target="_blank"><img src="../../../img/bg2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/be1.jpg" target="_blank"><img src="../../../img/be1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/mo2.jpg" target="_blank"><img src="../../../img/mo2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+  <a href="../../../img/mo1.jpg" target="_blank"><img src="../../../img/mo1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
+</div>
 
 ## Abstract
 
@@ -45,15 +38,28 @@ You'll leave knowing which pattern solves which problem,
 when to use each,
 and what you're really trading off with eventual consistency.
 
+## Elevator Pitch
+
+As AI writes more and more of our code,
+what actually matters for engineers is shifting —
+it's less about typing out the implementation
+and more about knowing how to design systems that hold up.
+
+Data consistency in distributed systems is a perfect example:
+no prompt is going to save you when your database rolls back,
+but your message broker already published that domain event.
+
+This talk breaks down the patterns —
+Outbox, Inbox, Sagas, idempotent consumers —
+so you walk away actually knowing which one to reach for and why.
+
 ## Takeaways
 
 - **Juniors** — a name and a mental model for bugs we've seen but couldn't explain
 - **Mids** — a concrete pattern catalogue: when to reach for Outbox, Inbox, Saga, or idempotency
 - **Seniors** — sharper trade-off intuition for consistency vs. complexity in system design decisions
 
----
-
-Presented in 2026 at:
+## Presented at
 
 - 🇵🇱 [GeeCON Krakow](https://geecon.org)
 - 🇧🇬 [JPrime Sofia](https://jprime.io)
@@ -61,11 +67,3 @@ Presented in 2026 at:
 - 🇲🇦 [Devoxx Morocco Casablanca](https://devoxx.ma)
 
 *[See all talks](../)*
-
-<div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0;">
-  <a href="../../../img/bg1.jpg" target="_blank"><img src="../../../img/bg1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/bg2.jpg" target="_blank"><img src="../../../img/bg2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/be1.jpg" target="_blank"><img src="../../../img/be1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/mo2.jpg" target="_blank"><img src="../../../img/mo2.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-  <a href="../../../img/mo1.jpg" target="_blank"><img src="../../../img/mo1.jpg" style="height: 160px; width: auto; border-radius: 6px; cursor: zoom-in;"></a>
-</div>
