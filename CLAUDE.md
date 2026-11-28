@@ -213,7 +213,16 @@ nav:
   # ... other articles
 ```
 
-**Important**: Add new articles near the top (after the "About Me" line) as they're listed in reverse chronological order.
+**Important**: The following items are pinned to the top of the nav and must always stay in this order, unless explicitly told otherwise:
+
+1. `"--- About Me ---": index.md`
+2. `"Conference Talks": blog/talks.md`
+3. `"My First Contribution to Micrometer": blog/micrometer-assertions-contribution.md`
+4. `"The Case of the Sometimes-Null Constant": blog/circular-initialization-mystery.md`
+5. `"'Tidy First?' and my Post-Reading Commitments": blog/tidy-first-commitments.md`
+6. `"[talk] Consistency Patterns in EDA": blog/talks/consistency-patterns-in-eda.md`
+
+Add new articles after these pinned items.
 
 ### Step 4: Update Tag Sections (index.md)
 

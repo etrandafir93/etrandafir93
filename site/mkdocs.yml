@@ -19,12 +19,14 @@ extra_javascript:
   - https://platform-api.sharethis.com/js/sharethis.js#property=69519501707ebdefb2a2468e&product=sop&source=platform
 nav:
   - "--- About Me ---": index.md
-  - "Property Based Testing": blog/property-based-testing.md
-  - "From Parameterized Tests to BDD Specifications": blog/unleash-junit5-bdd.md
+  - "Conference Talks": blog/talks.md
   - "My First Contribution to Micrometer": blog/micrometer-assertions-contribution.md
   - "The Case of the Sometimes-Null Constant": blog/circular-initialization-mystery.md
-  - "The Case of the Vanishing Schema Field": blog/avro-duplicate-class-mystery.md
   - "'Tidy First?' and my Post-Reading Commitments": blog/tidy-first-commitments.md
+  - "[talk] Consistency Patterns in EDA": blog/talks/consistency-patterns-in-eda.md
+  - "Property Based Testing": blog/property-based-testing.md
+  - "From Parameterized Tests to BDD Specifications": blog/unleash-junit5-bdd.md
+  - "The Case of the Vanishing Schema Field": blog/avro-duplicate-class-mystery.md
   - "Clojure Threading for Dummy Java Devs (such as myself)": blog/clojure-threading.md
   - "Less Mocks, More Functions!": blog/less-mocks-more-functions.md
   - "Java's Optional vs Kotlin: Side by Side": blog/java-optional-vs-kotlin.md

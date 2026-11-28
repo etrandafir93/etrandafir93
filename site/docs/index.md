@@ -26,6 +26,7 @@ I also value **communication and collaboration** and enjoy sharing my knowledge 
   <button class="tag-chip" onclick="showArticles('oop')">#oop (1)</button>
   <button class="tag-chip" onclick="showArticles('books')">#books (1)</button>
   <button class="tag-chip" onclick="showArticles('tools')">#tools (1)</button>
+  <button class="tag-chip" onclick="showArticles('community')">#community (1)</button>
 </div>
 
 <div id="design-articles" class="articles-container">
@@ -95,6 +96,12 @@ I also value **communication and collaboration** and enjoy sharing my knowledge 
 <div id="tools-articles" class="articles-container">
   <ul>
     <li><a href="blog/postfix-completion-templates/">Configure IntelliJ's Postfix Completion Templates</a></li>
+  </ul>
+</div>
+
+<div id="community-articles" class="articles-container">
+  <ul>
+    <li><a href="blog/talks/">Conference Talks</a></li>
   </ul>
 </div>
 
