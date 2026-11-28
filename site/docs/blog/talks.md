@@ -13,10 +13,10 @@ keywords: conference, speaking, event-driven architecture, consistency, coordina
 
 | Month | Conference | Talk | ⭐ | 🎬 |
 |-------|-----------|------|----|-----|
-| May | 🇵🇱 [GeeCON Krakow](https://geecon.org) | [[talk] Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | 4.30 / 5<br>*(12 votes)* | - |
-| May | 🇧🇬 [JPrime Sofia](https://jprime.io) | [[talk] Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | - | [YouTube](https://www.youtube.com/watch?v=RYyspplOMNw) |
-| Oct | 🇧🇪 [Devoxx Belgium Antwerp](https://devoxx.be) | [[talk] Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | 4.37 / 5<br>*(30 votes)* | [YouTube](https://www.youtube.com/watch?v=8JuQaWFKk4w) |
-| Nov | 🇲🇦 [Devoxx Morocco Marrakesh](https://devoxx.ma) | [[talk] Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | - | - |
+| May | 🇵🇱 [GeeCON Krakow](https://geecon.org) | [Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | 4.30 / 5<br>*(12 votes)* | - |
+| May | 🇧🇬 [JPrime Sofia](https://jprime.io) | [Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | - | [YouTube](https://www.youtube.com/watch?v=RYyspplOMNw) |
+| Oct | 🇧🇪 [Devoxx Belgium Antwerp](https://devoxx.be) | [Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | 4.37 / 5<br>*(30 votes)* | [YouTube](https://www.youtube.com/watch?v=8JuQaWFKk4w) |
+| Nov | 🇲🇦 [Devoxx Morocco Casablanca](https://devoxx.ma) | [Consistency Patterns<br>in Event-Driven Architecture](consistency-patterns-in-eda/) | - | - |
 
 <p style="margin-top: 3rem;">Countries visited so far:</p>
 
