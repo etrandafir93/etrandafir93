@@ -1,11 +1,11 @@
 ---
-description: Conferences where Emanuel Trandafir has spoken about Consistency and Coordination patterns in Event-Driven Architecture.
-keywords: conference, speaking, event-driven architecture, consistency, coordination, java, community, geecon, jprime, devoxx
+description: Conferences where Emanuel Trandafir has spoken about software architecture, distributed systems, and Java.
+keywords: conference, speaking, event-driven architecture, consistency, coordination, idempotency, retries, java, community, geecon, jprime, devoxx
 ---
 
 # Conference Talks
 
-*Last updated: November 2026*
+*Last updated: December 2026*
 
 [`#community`](/#community)
 
