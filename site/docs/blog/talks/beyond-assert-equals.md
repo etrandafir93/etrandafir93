@@ -9,11 +9,11 @@ keywords: testing, junit, bdd, behavior driven development, property based testi
 
 ## Abstract
 
-_"Do we round before or after tax?"_
-"After. Obviously."
-_"How do you know?"_
-"Well... the tests..."
-I open the tests. I close the tests.
+_"Do we round before or after tax?"_  
+"After. Obviously."  
+_"How do you know?"_  
+"Well... the tests..."  
+I open the tests. I close the tests.  
 "...I'll get back to you."
 
 We have hundreds of tests, all green,
