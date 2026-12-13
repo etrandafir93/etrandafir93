@@ -22,6 +22,8 @@ nav:
   - "The Case of the Sometimes-Null Constant": blog/circular-initialization-mystery.md
   - "'Tidy First?' and my Post-Reading Commitments": blog/tidy-first-commitments.md
   - "[talk] Consistency Patterns in EDA": blog/talks/consistency-patterns-in-eda.md
+  - "[talk] Mission: Idempotent": blog/talks/mission-idempotent.md
+  - "[talk] Beyond assertEquals": blog/talks/beyond-assert-equals.md
   - "Property Based Testing": blog/property-based-testing.md
   - "From Parameterized Tests to BDD Specifications": blog/unleash-junit5-bdd.md
   - "The Case of the Vanishing Schema Field": blog/avro-duplicate-class-mystery.md
