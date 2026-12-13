@@ -1,6 +1,6 @@
 ---
 description: Abstract for the talk "Beyond assertEquals: Getting Creative with Tests" by Emanuel Trandafir.
-keywords: testing, junit5, bdd, parameterized tests, property-based testing, dynamic tests, java, test design
+keywords: testing, junit, bdd, behavior driven development, property based testing, snapshot testing, parameterized tests, java, test design
 ---
 
 # [talk] Beyond assertEquals: Getting Creative with Tests
@@ -9,27 +9,53 @@ keywords: testing, junit5, bdd, parameterized tests, property-based testing, dyn
 
 ## Abstract
 
-AI can write a hundred tests in seconds. Most of them tell you nothing.
-They run green, repeat the implementation, and say little about what the system is supposed to do.
+_"Do we round before or after tax?"_
+"After. Obviously."
+_"How do you know?"_
+"Well... the tests..."
+I open the tests. I close the tests.
+"...I'll get back to you."
 
-But tests can be more than a safety net.
-Done well, they are the clearest description of your domain rules,
-in a form that always stays in sync with the code.
-Writing them forces you to understand the rules yourself,
-and reading them lets everyone else understand them too.
+We have hundreds of tests, all green,
+and none of them can answer a simple question about our own system.
+They mirror the implementation and check what the code already does.
+We don't have a testing problem.
+We have an understanding problem.
 
-In this talk, we get creative with JUnit to express business rules clearly.
-We turn parameterized tests into BDD-style specifications,
-generate cases with dynamic tests,
-and state what should always hold with property-based testing.
+Behavior-Driven Development describes what a system should do
+through examples written in the language of the business.
+Property-Based Testing goes a step further:
+instead of single examples,
+it states the rules that must always hold,
+from business rules to non-functional requirements
+such as error handling and idempotency.
+Snapshot testing pins down what users actually see,
+like a CLI's output or a templated email,
+and makes changes to it easier to review.
 
-You will leave with practical techniques to understand what your software really does,
-and to explain it to others — whether they are teammates, reviewers, or AI agents.
+In this talk,
+we take the core of each idea and apply it in plain JUnit,
+with no need for a separate BDD or property-based testing framework.
+The result is a test suite that describes how the system behaves,
+and answers questions instead of raising them,
+whether they come from a teammate, a reviewer, or an AI agent.
+
+## Elevator Pitch
+
+Most test suites are green,
+yet they can't answer a simple question about the system they test.
+We take the core ideas behind Behavior-Driven Development,
+Property-Based Testing and snapshot testing,
+and apply them in plain JUnit,
+without a dedicated framework for each.
+The result is tests that describe what the system does,
+from business rules to error handling and idempotency,
+in a form that teammates, reviewers and AI agents can read.
 
 ## Takeaways
 
 - **Juniors** — a shift in mindset: tests as documentation, not just a green checkmark
-- **Mids** — concrete JUnit techniques: parameterized tests as BDD specs, dynamic tests, property-based testing
+- **Mids** — concrete techniques in plain JUnit: parameterized tests as BDD specs, property-based testing for business and non-functional rules, and snapshot tests
 - **Seniors** — a sharper lens for reviewing test suites: are they describing the domain, or just mirroring the code?
 
 *[See all talks](../)*
